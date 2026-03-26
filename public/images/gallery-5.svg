@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <rect width="800" height="520" fill="#eef9e8"/>
+  <rect y="350" width="800" height="170" fill="#c1de91"/>
+  <path d="M400 392C405 292 424 221 458 132" fill="none" stroke="#7b5836" stroke-width="18" stroke-linecap="round"/>
+  <path d="M458 152C401 165 346 198 307 246C331 269 368 283 407 284C473 286 535 250 566 192C539 165 500 150 458 152Z" fill="#84bc52"/>
+  <path d="M438 230C383 233 330 255 284 299C307 319 341 332 380 336C434 341 487 325 531 292C510 256 478 234 438 230Z" fill="#72a840"/>
+  <circle cx="470" cy="196" r="18" fill="#f45b4f"/>
+  <circle cx="498" cy="214" r="18" fill="#f45b4f"/>
+  <circle cx="524" cy="192" r="18" fill="#f45b4f"/>
+  <text x="54" y="472" font-size="34" font-family="Arial, sans-serif" fill="#41621d">枝叶近景样本</text>
+</svg>

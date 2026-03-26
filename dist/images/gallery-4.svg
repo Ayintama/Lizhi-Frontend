@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <rect width="800" height="520" fill="#f2f8e9"/>
+  <rect y="370" width="800" height="150" fill="#c6dd98"/>
+  <path d="M134 390C225 310 315 220 410 138" fill="none" stroke="#785131" stroke-width="18" stroke-linecap="round"/>
+  <path d="M414 142C468 140 519 156 564 193C549 219 524 240 492 252C437 273 374 261 328 225C345 179 373 150 414 142Z" fill="#74ac42"/>
+  <path d="M492 255C520 247 548 248 576 260C562 286 539 306 509 317C474 331 435 328 402 311C418 281 449 264 492 255Z" fill="#88c159"/>
+  <path d="M455 176C483 191 503 214 514 245" fill="none" stroke="#d69a58" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="462" cy="240" rx="40" ry="22" fill="#6b3e24"/>
+  <circle cx="448" cy="236" r="7" fill="#21120d"/>
+  <circle cx="482" cy="245" r="6" fill="#21120d"/>
+  <text x="52" y="472" font-size="34" font-family="Arial, sans-serif" fill="#41621d">卷叶虫危害表现</text>
+</svg>

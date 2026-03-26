@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <rect width="800" height="520" fill="#edf7df"/>
+  <circle cx="125" cy="88" r="42" fill="#f4c14f"/>
+  <rect y="360" width="800" height="160" fill="#b7d98b"/>
+  <path d="M170 400C250 240 360 150 470 130C555 115 650 138 725 196" fill="none" stroke="#6ea240" stroke-width="20" stroke-linecap="round"/>
+  <ellipse cx="330" cy="255" rx="118" ry="72" fill="#7bb44a"/>
+  <ellipse cx="455" cy="215" rx="105" ry="68" fill="#70a93f"/>
+  <ellipse cx="560" cy="250" rx="112" ry="74" fill="#87bf57"/>
+  <rect x="432" y="230" width="22" height="125" rx="11" fill="#7a5430"/>
+  <ellipse cx="520" cy="292" rx="44" ry="28" fill="#8d5a3d"/>
+  <circle cx="510" cy="284" r="10" fill="#40231a"/>
+  <circle cx="535" cy="298" r="8" fill="#40231a"/>
+  <text x="54" y="474" font-size="34" font-family="Arial, sans-serif" fill="#41621d">荔枝蝽样本图</text>
+</svg>

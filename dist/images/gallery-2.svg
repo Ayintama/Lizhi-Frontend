@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <rect width="800" height="520" fill="#f6fbef"/>
+  <rect y="385" width="800" height="135" fill="#c8e3a1"/>
+  <path d="M215 396C250 270 322 165 420 108" fill="none" stroke="#7c5a37" stroke-width="16" stroke-linecap="round"/>
+  <path d="M382 150C312 174 252 220 212 288C240 305 282 311 322 304C392 290 437 232 443 170C425 154 405 147 382 150Z" fill="#70a83f"/>
+  <path d="M427 130C475 157 511 198 530 247C494 264 445 266 403 248C348 224 317 178 321 129C354 114 393 112 427 130Z" fill="#86bf57"/>
+  <path d="M366 196C392 212 405 240 399 268" fill="none" stroke="#c17a39" stroke-width="8" stroke-linecap="round"/>
+  <path d="M435 177C463 192 478 218 478 250" fill="none" stroke="#c17a39" stroke-width="8" stroke-linecap="round"/>
+  <text x="52" y="470" font-size="34" font-family="Arial, sans-serif" fill="#41621d">荔枝叶片受害图</text>
+</svg>

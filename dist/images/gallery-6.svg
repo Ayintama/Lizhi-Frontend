@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520">
+  <rect width="800" height="520" fill="#eef7ff"/>
+  <rect y="350" width="800" height="170" fill="#bddb96"/>
+  <path d="M120 390C215 255 318 180 438 152C542 128 648 156 738 236" fill="none" stroke="#678f3b" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="234" cy="232" r="72" fill="#80b84d"/>
+  <circle cx="374" cy="196" r="86" fill="#75ad43"/>
+  <circle cx="538" cy="228" r="80" fill="#8ec35f"/>
+  <rect x="520" y="222" width="20" height="118" rx="10" fill="#744f31"/>
+  <rect x="542" y="206" width="118" height="70" rx="14" fill="#f7f1dd" stroke="#8b866f" stroke-width="4"/>
+  <rect x="568" y="184" width="58" height="34" rx="10" fill="#d5e3e8"/>
+  <circle cx="601" cy="241" r="13" fill="#607273"/>
+  <text x="52" y="474" font-size="34" font-family="Arial, sans-serif" fill="#41621d">荔枝园图像采集</text>
+</svg>
