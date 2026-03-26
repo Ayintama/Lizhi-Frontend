@@ -49,7 +49,6 @@ front
 │   │   └── QA.vue
 │   ├── App.vue
 │   └── main.js
-├── .env.example
 ├── index.html
 ├── package.json
 └── vite.config.js
@@ -63,9 +62,6 @@ npm install
 
 如果当前终端里拿不到 `npm`，可以这样运行：
 
-```bash
-PATH=/Users/ayintama/.nvm/versions/node/v20.15.1/bin:$PATH npm install
-```
 
 ## 启动项目
 
